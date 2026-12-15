@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+
+PackageIdentifier: MihrabHQ.Mihrab
+PackageVersion: 2.45.1
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ReleaseDate: 2026-12-15
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/MihrabHQ/Mihrab/releases/download/v2.45.1/Mihrab-2.45.1-win-x64.exe
+  InstallerSha256: 3E40EF7DBC0F05DBB8999822358946851E2197427D32E12DDF91538D399DFBED
+- Architecture: arm64
+  InstallerUrl: https://github.com/MihrabHQ/Mihrab/releases/download/v2.45.1/Mihrab-2.45.1-win-arm64.exe
+  InstallerSha256: 6EA429CCECBDF499D0C7FD771E2572063DB8DFDAE10C4A2CA6C2171ABBD97692
+ManifestType: installer
+ManifestVersion: 1.10.0
